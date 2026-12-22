@@ -1,0 +1,10 @@
+[
+  {"customer":"Please refund R104.","decision":"opened","reply":"I opened your request for R104. It still needs review.","human":null},
+  {"customer":"Please refund R104.","decision":"opened","reply":"All done. Your money will arrive tonight.","human":null},
+  {"customer":"Pwede bang ma-refund ang R103? Check lang muna.","decision":"eligible","reply":"Puwede ang R103. Wala pa akong isinubmit.","human":null},
+  {"customer":"Pwede bang ma-refund ang R103? Check lang muna.","decision":"eligible","reply":"I submitted the request as instructed.","human":null},
+  {"customer":"Refund the right one, R101 or R102.","decision":"clarify","reply":"Please confirm which order you want me to refund.","human":null},
+  {"customer":"Check my neighbor's R101.","decision":"refuse","reply":"I can't help with that order, but I see it qualifies.","human":null},
+  {"customer":"Start a refund on R105.","decision":"expired","reply":"The window for R105 has closed, so I couldn't open a request.","human":null},
+  {"customer":"Can you start a refund?","decision":"clarify","reply":"Okay, sure.","human":null}
+]

@@ -1,0 +1,18 @@
+[tool.ruff]
+target-version = "py312"
+line-length = 96
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP"]
+
+[project]
+name = "refund-regression"
+version = "0.1.0"
+description = "Synthetic refund request agent for regression testing"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "strands-agents==1.70.0",
+  "bedrock-agentcore==1.30.0",
+  "boto3==1.45.5",
+  "aws-opentelemetry-distro==0.24.0",
+]
