@@ -1,0 +1,71 @@
+name: AgentCore staging gate
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: Candidate model
+        type: choice
+        options: [nova, sonnet, haiku]
+        required: true
+  workflow_call:
+    inputs:
+      model:
+        type: string
+        required: true
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    environment: agent-eval
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -c constraints.txt -r requirements.txt
+      - run: python -m unittest discover -s tests
+      - uses: aws-actions/configure-aws-credentials@v6.3.3
+        with:
+          role-to-assume: ${{ vars.EVAL_ROLE_ARN }}
+          aws-region: us-east-1
+      - name: Run all 24 tasks three times against a pinned staging endpoint
+        env:
+          MODEL: ${{ inputs.model }}
+          ARN: ${{ vars.RUNTIME_ARN }}
+          ENDPOINT: ${{ vars.RUNTIME_ENDPOINT }}
+          VERSION: ${{ vars.RUNTIME_VERSION }}
+        run: |
+          case "$MODEL" in nova|sonnet|haiku) ;; *) exit 2 ;; esac
+          python run.py runtime --variants "$MODEL" --repeats 3 --threshold 0.95 \
+            --arn "$ARN" --endpoint "$ENDPOINT" --version "$VERSION" --rates prices.json --inference-target 4 --out runs/staging
+      - name: Preserve evidence even on failure
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: staging-evidence-${{ github.run_id }}-${{ github.run_attempt }}
+          path: runs/staging/
+          retention-days: 7
+          if-no-files-found: warn
+  package:
+    needs: evaluate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Package only a passing candidate
+        uses: actions/upload-artifact@v4
+        with:
+          name: evaluated-source-${{ github.sha }}
+          path: |
+            main.py
+            pyproject.toml
+            constraints.txt
+            uv.lock

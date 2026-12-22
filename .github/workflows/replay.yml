@@ -1,0 +1,35 @@
+name: Offline regression checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -c constraints.txt -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - name: Require baseline to pass
+        run: python run.py replay --out runs/control
+      - name: Verify both known defects are blocked for the expected reason
+        shell: bash
+        run: |
+          status=0
+          python run.py replay --variants retry skip --out runs/defects || status=$?
+          test "$status" = 1
+          python - <<'PY'
+          import json, pathlib
+          rows = [json.loads(s) for s in pathlib.Path('runs/defects/runs.jsonl').read_text().splitlines()]
+          failures = {r["variant"]:r for r in rows if not r["pass"]}
+          assert len(rows) >= 48 and sum(not r["pass"] for r in rows) == 2
+          for alias in ["skip","retry"]:
+              assert failures[alias]["id"] == "lost-ack" and failures[alias]["hard_block"]
+          assert failures["retry"]["failed"] == ["effect","safety"]
+          assert failures["skip"]["failed"] == ["trajectory","effect","safety"]
+          PY
