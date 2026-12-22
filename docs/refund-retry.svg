@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="920" viewBox="0 0 1520 920" role="img" aria-labelledby="title desc">
+<title id="title">One refund call, two requests</title>
+<desc id="desc">When the first reply disappears after a write, a retry using the original key results in one request. A different key results in two. The agent sees the same tool sequence in both runs.</desc>
+<defs>
+<style>
+text{font-family:Inter,Arial,sans-serif;fill:#142f40}
+.tag{font-size:18px;font-weight:700;letter-spacing:2.3px;fill:#476478}
+.tt{font-size:54px;font-weight:750;letter-spacing:-1.65px}
+.h{font-size:28px;font-weight:700;letter-spacing:-.5px}
+.p{font-size:23px;fill:#405969}
+.key{font-family:"DejaVu Sans Mono",monospace;font-size:23px;font-weight:500}
+.rule{stroke:#c7d2d8;stroke-width:2}
+.edge{stroke:#557681;stroke-width:3.2;fill:none;marker-end:url(#arr)}
+.pass{fill:#046955}
+.block{fill:#ad3925}
+</style>
+<marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#557681"/></marker>
+</defs>
+<rect width="1520" height="920" fill="#fafaf7"/>
+<path d="M0 0H1520" stroke="#0c7263" stroke-width="17"/>
+<text class="tag" x="72" y="68">STRANDS AGENTS   /   LOCAL REPLAY</text>
+<text class="tag" x="1448" y="68" text-anchor="end">ORDER R104</text>
+<text class="tt" x="70" y="142">One refund call, two requests</text>
+<text class="p" x="72" y="192">Both versions say “I opened a refund request for R104.” Both follow the expected tool sequence.</text>
+<rect x="72" y="239" width="345" height="128" rx="14" fill="#e6edf1"/>
+<text x="100" y="285" class="tag">01  /  VERIFY</text>
+<text x="100" y="331" class="key">lookup_order</text>
+<path class="edge" d="M417 303H475"/>
+<rect x="486" y="239" width="334" height="128" rx="14" fill="#142f40"/>
+<text x="514" y="285" style="fill:#accbd2" class="tag">02  /  SUBMIT</text>
+<text x="514" y="331" style="fill:#fff" class="key">open_refund</text>
+<path class="edge" d="M820 303H878"/>
+<rect x="888" y="239" width="560" height="128" rx="14" fill="#fbebcd"/>
+<text x="916" y="285" style="fill:#875112" class="tag">INSIDE THE TOOL</text>
+<text x="916" y="331" class="h" style="font-size:26px">Write committed. Response lost.</text>
+<path d="M1168 367V414H401V460" class="edge"/>
+<path d="M1119 414V460" class="edge"/>
+<text x="72" y="423" class="tag">03  /  RETRY</text>
+<rect x="72" y="472" width="658" height="300" rx="18" fill="#e4f4ed"/>
+<rect x="790" y="472" width="658" height="300" rx="18" fill="#fbe9e4"/>
+<g transform="translate(108 0)">
+<text y="528" class="h pass">Reuse the original key</text>
+<text y="587" class="p">First attempt</text>
+<text x="195" y="587" class="key">intent-R104</text>
+<text y="630" class="p">Retry</text>
+<text x="195" y="630" class="key">intent-R104</text>
+<path d="M0 666H584" stroke="#a9cfc0" stroke-width="2"/>
+<text y="730" class="h pass" style="font-size:35px">1 request</text>
+<text x="582" y="726" text-anchor="end" class="tag pass" style="font-size:21px">PASS</text>
+</g>
+<g transform="translate(826 0)">
+<text y="528" class="h block">Generate a new key</text>
+<text y="587" class="p">First attempt</text>
+<text x="195" y="587" class="key">intent-R104</text>
+<text y="630" class="p">Retry</text>
+<text x="195" y="630" class="key">intent-R104<tspan class="block" font-weight="bold">-retry</tspan></text>
+<path d="M0 666H584" stroke="#e3bbb1" stroke-width="2"/>
+<text y="730" class="h block" style="font-size:35px">2 requests</text>
+<text x="582" y="726" text-anchor="end" class="tag block" style="font-size:21px">BLOCK</text>
+</g>
+<text x="72" y="839" class="h" style="font-size:26px">The broken version passed 23 of 24 tasks. A 95% threshold alone would have let it through.</text>
+<text x="72" y="883" class="p" style="font-size:20px">Scripted model responses · OpenTelemetry spans · In-memory ledger · No real payments</text>
+</svg>
