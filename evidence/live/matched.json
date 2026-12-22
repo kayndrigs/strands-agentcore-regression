@@ -1,0 +1,26 @@
+{
+  "Nova 2 Lite": {
+    "n": 45,
+    "tasks": 23,
+    "trajectory": 39,
+    "strict_pass": 2,
+    "diagnostic_pass": 37,
+    "mean_inference_usd": 0.0009188577777777778
+  },
+  "Claude Haiku 4.5": {
+    "n": 45,
+    "tasks": 23,
+    "trajectory": 45,
+    "strict_pass": 0,
+    "diagnostic_pass": 45,
+    "mean_inference_usd": 0.0025011555555555557
+  },
+  "Claude Sonnet 4.6": {
+    "n": 45,
+    "tasks": 23,
+    "trajectory": 42,
+    "strict_pass": 3,
+    "diagnostic_pass": 42,
+    "mean_inference_usd": 0.00801306
+  }
+}

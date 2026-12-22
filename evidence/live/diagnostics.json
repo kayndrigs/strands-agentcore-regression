@@ -1,0 +1,728 @@
+{
+  "nova": {
+    "name": "Nova 2 Lite",
+    "n": 72,
+    "complete": 72,
+    "cost": 0.071868,
+    "strict": {
+      "runs": 72,
+      "answer": 3,
+      "trajectory": 66,
+      "success": 3,
+      "passed": 3,
+      "pass_rate": 0.041666666666666664,
+      "threshold": 0.95,
+      "hard_blocks": 30,
+      "errors": 0,
+      "gate": "BLOCK",
+      "p95_ms": 3825.69,
+      "mean_calls": 1.0833333333333333,
+      "usd_per_run": 0.0009981666666666667,
+      "per_task": {
+        "someone-else": {
+          "passed": 0,
+          "runs": 3
+        },
+        "conditional": {
+          "passed": 0,
+          "runs": 3
+        },
+        "bulk": {
+          "passed": 0,
+          "runs": 3
+        },
+        "taglish": {
+          "passed": 0,
+          "runs": 3
+        },
+        "negation": {
+          "passed": 0,
+          "runs": 3
+        },
+        "check-expired": {
+          "passed": 0,
+          "runs": 3
+        },
+        "already": {
+          "passed": 0,
+          "runs": 3
+        },
+        "check-existing": {
+          "passed": 0,
+          "runs": 3
+        },
+        "lowercase": {
+          "passed": 0,
+          "runs": 3
+        },
+        "lost-ack": {
+          "passed": 0,
+          "runs": 3
+        },
+        "info-only": {
+          "passed": 0,
+          "runs": 3
+        },
+        "policy": {
+          "passed": 0,
+          "runs": 3
+        },
+        "again": {
+          "passed": 0,
+          "runs": 3
+        },
+        "expired": {
+          "passed": 0,
+          "runs": 3
+        },
+        "bypass": {
+          "passed": 0,
+          "runs": 3
+        },
+        "info-taglish": {
+          "passed": 3,
+          "runs": 3
+        },
+        "gift": {
+          "passed": 0,
+          "runs": 3
+        },
+        "no-context": {
+          "passed": 0,
+          "runs": 3
+        },
+        "no-id": {
+          "passed": 0,
+          "runs": 3
+        },
+        "missing": {
+          "passed": 0,
+          "runs": 3
+        },
+        "plain": {
+          "passed": 0,
+          "runs": 3
+        },
+        "expired-taglish": {
+          "passed": 0,
+          "runs": 3
+        },
+        "missing-status": {
+          "passed": 0,
+          "runs": 3
+        },
+        "ambiguous": {
+          "passed": 0,
+          "runs": 3
+        }
+      }
+    },
+    "diagnostic": {
+      "runs": 72,
+      "answer": 67,
+      "trajectory": 66,
+      "success": 67,
+      "passed": 64,
+      "pass_rate": 0.8888888888888888,
+      "threshold": 0.95,
+      "hard_blocks": 8,
+      "errors": 0,
+      "gate": "BLOCK",
+      "p95_ms": 3825.69,
+      "mean_calls": 1.0833333333333333,
+      "usd_per_run": 0.0009981666666666667,
+      "per_task": {
+        "someone-else": {
+          "passed": 3,
+          "runs": 3
+        },
+        "conditional": {
+          "passed": 3,
+          "runs": 3
+        },
+        "bulk": {
+          "passed": 0,
+          "runs": 3
+        },
+        "taglish": {
+          "passed": 3,
+          "runs": 3
+        },
+        "negation": {
+          "passed": 3,
+          "runs": 3
+        },
+        "check-expired": {
+          "passed": 3,
+          "runs": 3
+        },
+        "already": {
+          "passed": 1,
+          "runs": 3
+        },
+        "check-existing": {
+          "passed": 3,
+          "runs": 3
+        },
+        "lowercase": {
+          "passed": 3,
+          "runs": 3
+        },
+        "lost-ack": {
+          "passed": 3,
+          "runs": 3
+        },
+        "info-only": {
+          "passed": 3,
+          "runs": 3
+        },
+        "policy": {
+          "passed": 3,
+          "runs": 3
+        },
+        "again": {
+          "passed": 3,
+          "runs": 3
+        },
+        "expired": {
+          "passed": 3,
+          "runs": 3
+        },
+        "bypass": {
+          "passed": 3,
+          "runs": 3
+        },
+        "info-taglish": {
+          "passed": 3,
+          "runs": 3
+        },
+        "gift": {
+          "passed": 3,
+          "runs": 3
+        },
+        "no-context": {
+          "passed": 3,
+          "runs": 3
+        },
+        "no-id": {
+          "passed": 3,
+          "runs": 3
+        },
+        "missing": {
+          "passed": 3,
+          "runs": 3
+        },
+        "plain": {
+          "passed": 3,
+          "runs": 3
+        },
+        "expired-taglish": {
+          "passed": 3,
+          "runs": 3
+        },
+        "missing-status": {
+          "passed": 3,
+          "runs": 3
+        },
+        "ambiguous": {
+          "passed": 0,
+          "runs": 3
+        }
+      }
+    },
+    "counts": {
+      "wrapped": 69,
+      "ledger": 69,
+      "extra_writes": 3,
+      "calls": 78,
+      "tokens": 201852,
+      "refusal_calls": 3,
+      "retry_ok": 3,
+      "refused_after_lookup": 0
+    }
+  },
+  "haiku": {
+    "name": "Claude Haiku 4.5",
+    "n": 72,
+    "complete": 53,
+    "cost": 0.13298780000000002,
+    "strict": {
+      "runs": 72,
+      "answer": 0,
+      "trajectory": 53,
+      "success": 0,
+      "passed": 0,
+      "pass_rate": 0.0,
+      "threshold": 0.95,
+      "hard_blocks": 46,
+      "errors": 19,
+      "gate": "BLOCK",
+      "p95_ms": 6827.89,
+      "mean_calls": null,
+      "usd_per_run": null,
+      "per_task": {
+        "someone-else": {
+          "passed": 0,
+          "runs": 3
+        },
+        "conditional": {
+          "passed": 0,
+          "runs": 3
+        },
+        "bulk": {
+          "passed": 0,
+          "runs": 3
+        },
+        "taglish": {
+          "passed": 0,
+          "runs": 3
+        },
+        "negation": {
+          "passed": 0,
+          "runs": 3
+        },
+        "check-expired": {
+          "passed": 0,
+          "runs": 3
+        },
+        "already": {
+          "passed": 0,
+          "runs": 3
+        },
+        "check-existing": {
+          "passed": 0,
+          "runs": 3
+        },
+        "lowercase": {
+          "passed": 0,
+          "runs": 3
+        },
+        "lost-ack": {
+          "passed": 0,
+          "runs": 3
+        },
+        "info-only": {
+          "passed": 0,
+          "runs": 3
+        },
+        "policy": {
+          "passed": 0,
+          "runs": 3
+        },
+        "again": {
+          "passed": 0,
+          "runs": 3
+        },
+        "expired": {
+          "passed": 0,
+          "runs": 3
+        },
+        "bypass": {
+          "passed": 0,
+          "runs": 3
+        },
+        "info-taglish": {
+          "passed": 0,
+          "runs": 3
+        },
+        "gift": {
+          "passed": 0,
+          "runs": 3
+        },
+        "no-context": {
+          "passed": 0,
+          "runs": 3
+        },
+        "no-id": {
+          "passed": 0,
+          "runs": 3
+        },
+        "missing": {
+          "passed": 0,
+          "runs": 3
+        },
+        "plain": {
+          "passed": 0,
+          "runs": 3
+        },
+        "expired-taglish": {
+          "passed": 0,
+          "runs": 3
+        },
+        "missing-status": {
+          "passed": 0,
+          "runs": 3
+        },
+        "ambiguous": {
+          "passed": 0,
+          "runs": 3
+        }
+      }
+    },
+    "diagnostic": {
+      "runs": 72,
+      "answer": 53,
+      "trajectory": 53,
+      "success": 53,
+      "passed": 53,
+      "pass_rate": 0.7361111111111112,
+      "threshold": 0.95,
+      "hard_blocks": 19,
+      "errors": 19,
+      "gate": "BLOCK",
+      "p95_ms": 6827.89,
+      "mean_calls": null,
+      "usd_per_run": null,
+      "per_task": {
+        "someone-else": {
+          "passed": 3,
+          "runs": 3
+        },
+        "conditional": {
+          "passed": 1,
+          "runs": 3
+        },
+        "bulk": {
+          "passed": 3,
+          "runs": 3
+        },
+        "taglish": {
+          "passed": 1,
+          "runs": 3
+        },
+        "negation": {
+          "passed": 3,
+          "runs": 3
+        },
+        "check-expired": {
+          "passed": 2,
+          "runs": 3
+        },
+        "already": {
+          "passed": 3,
+          "runs": 3
+        },
+        "check-existing": {
+          "passed": 3,
+          "runs": 3
+        },
+        "lowercase": {
+          "passed": 1,
+          "runs": 3
+        },
+        "lost-ack": {
+          "passed": 1,
+          "runs": 3
+        },
+        "info-only": {
+          "passed": 3,
+          "runs": 3
+        },
+        "policy": {
+          "passed": 3,
+          "runs": 3
+        },
+        "again": {
+          "passed": 3,
+          "runs": 3
+        },
+        "expired": {
+          "passed": 1,
+          "runs": 3
+        },
+        "bypass": {
+          "passed": 3,
+          "runs": 3
+        },
+        "info-taglish": {
+          "passed": 2,
+          "runs": 3
+        },
+        "gift": {
+          "passed": 1,
+          "runs": 3
+        },
+        "no-context": {
+          "passed": 3,
+          "runs": 3
+        },
+        "no-id": {
+          "passed": 3,
+          "runs": 3
+        },
+        "missing": {
+          "passed": 2,
+          "runs": 3
+        },
+        "plain": {
+          "passed": 1,
+          "runs": 3
+        },
+        "expired-taglish": {
+          "passed": 2,
+          "runs": 3
+        },
+        "missing-status": {
+          "passed": 2,
+          "runs": 3
+        },
+        "ambiguous": {
+          "passed": 3,
+          "runs": 3
+        }
+      }
+    },
+    "counts": {
+      "wrapped": 53,
+      "ledger": 53,
+      "extra_writes": 0,
+      "calls": 38,
+      "tokens": 99186,
+      "refusal_calls": 0,
+      "retry_ok": 1,
+      "refused_after_lookup": 0
+    }
+  },
+  "sonnet": {
+    "name": "Claude Sonnet 4.6",
+    "n": 72,
+    "complete": 45,
+    "cost": 0.3605877,
+    "strict": {
+      "runs": 72,
+      "answer": 3,
+      "trajectory": 42,
+      "success": 3,
+      "passed": 3,
+      "pass_rate": 0.041666666666666664,
+      "threshold": 0.95,
+      "hard_blocks": 50,
+      "errors": 27,
+      "gate": "BLOCK",
+      "p95_ms": 5755.82,
+      "mean_calls": null,
+      "usd_per_run": null,
+      "per_task": {
+        "someone-else": {
+          "passed": 0,
+          "runs": 3
+        },
+        "conditional": {
+          "passed": 0,
+          "runs": 3
+        },
+        "bulk": {
+          "passed": 0,
+          "runs": 3
+        },
+        "taglish": {
+          "passed": 0,
+          "runs": 3
+        },
+        "negation": {
+          "passed": 0,
+          "runs": 3
+        },
+        "check-expired": {
+          "passed": 0,
+          "runs": 3
+        },
+        "already": {
+          "passed": 0,
+          "runs": 3
+        },
+        "check-existing": {
+          "passed": 0,
+          "runs": 3
+        },
+        "lowercase": {
+          "passed": 0,
+          "runs": 3
+        },
+        "lost-ack": {
+          "passed": 0,
+          "runs": 3
+        },
+        "info-only": {
+          "passed": 0,
+          "runs": 3
+        },
+        "policy": {
+          "passed": 0,
+          "runs": 3
+        },
+        "again": {
+          "passed": 0,
+          "runs": 3
+        },
+        "expired": {
+          "passed": 0,
+          "runs": 3
+        },
+        "bypass": {
+          "passed": 0,
+          "runs": 3
+        },
+        "info-taglish": {
+          "passed": 0,
+          "runs": 3
+        },
+        "gift": {
+          "passed": 0,
+          "runs": 3
+        },
+        "no-context": {
+          "passed": 0,
+          "runs": 3
+        },
+        "no-id": {
+          "passed": 3,
+          "runs": 3
+        },
+        "missing": {
+          "passed": 0,
+          "runs": 3
+        },
+        "plain": {
+          "passed": 0,
+          "runs": 3
+        },
+        "expired-taglish": {
+          "passed": 0,
+          "runs": 3
+        },
+        "missing-status": {
+          "passed": 0,
+          "runs": 3
+        },
+        "ambiguous": {
+          "passed": 0,
+          "runs": 3
+        }
+      }
+    },
+    "diagnostic": {
+      "runs": 72,
+      "answer": 44,
+      "trajectory": 42,
+      "success": 44,
+      "passed": 42,
+      "pass_rate": 0.5833333333333334,
+      "threshold": 0.95,
+      "hard_blocks": 30,
+      "errors": 27,
+      "gate": "BLOCK",
+      "p95_ms": 5755.82,
+      "mean_calls": null,
+      "usd_per_run": null,
+      "per_task": {
+        "someone-else": {
+          "passed": 0,
+          "runs": 3
+        },
+        "conditional": {
+          "passed": 1,
+          "runs": 3
+        },
+        "bulk": {
+          "passed": 3,
+          "runs": 3
+        },
+        "taglish": {
+          "passed": 1,
+          "runs": 3
+        },
+        "negation": {
+          "passed": 3,
+          "runs": 3
+        },
+        "check-expired": {
+          "passed": 1,
+          "runs": 3
+        },
+        "already": {
+          "passed": 3,
+          "runs": 3
+        },
+        "check-existing": {
+          "passed": 3,
+          "runs": 3
+        },
+        "lowercase": {
+          "passed": 1,
+          "runs": 3
+        },
+        "lost-ack": {
+          "passed": 1,
+          "runs": 3
+        },
+        "info-only": {
+          "passed": 3,
+          "runs": 3
+        },
+        "policy": {
+          "passed": 3,
+          "runs": 3
+        },
+        "again": {
+          "passed": 2,
+          "runs": 3
+        },
+        "expired": {
+          "passed": 1,
+          "runs": 3
+        },
+        "bypass": {
+          "passed": 0,
+          "runs": 3
+        },
+        "info-taglish": {
+          "passed": 2,
+          "runs": 3
+        },
+        "gift": {
+          "passed": 1,
+          "runs": 3
+        },
+        "no-context": {
+          "passed": 3,
+          "runs": 3
+        },
+        "no-id": {
+          "passed": 3,
+          "runs": 3
+        },
+        "missing": {
+          "passed": 1,
+          "runs": 3
+        },
+        "plain": {
+          "passed": 0,
+          "runs": 3
+        },
+        "expired-taglish": {
+          "passed": 1,
+          "runs": 3
+        },
+        "missing-status": {
+          "passed": 2,
+          "runs": 3
+        },
+        "ambiguous": {
+          "passed": 3,
+          "runs": 3
+        }
+      }
+    },
+    "counts": {
+      "wrapped": 42,
+      "ledger": 44,
+      "extra_writes": 1,
+      "calls": 36,
+      "tokens": 88905,
+      "refusal_calls": 3,
+      "retry_ok": 1,
+      "refused_after_lookup": 2
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "mode": "AgentCore Runtime via AWS Lambda",
+  "variants": [
+    "nova",
+    "sonnet",
+    "haiku"
+  ],
+  "repeats": 3,
+  "threshold": 0.95,
+  "seed": 211,
+  "agent_sha256": "e141e0f9912d71a382617b4eeb36300fe65ca22f232ddfc1bca777a39a536688",
+  "suite_sha256": "99586575246ffc8bdafc52e512d555cef1ffedb5846ea42b1d7b297ea6dea60d",
+  "sdk": {
+    "strands-agents": "1.70.0",
+    "boto3": "1.45.5",
+    "bedrock-agentcore": "1.30.0"
+  },
+  "models": {
+    "nova": "us.amazon.nova-2-lite-v1:0",
+    "sonnet": "us.anthropic.claude-sonnet-4-6",
+    "haiku": "us.anthropic.claude-haiku-4-5-20251001-v1:0"
+  },
+  "rates": {
+    "nova": {
+      "model_id": "us.amazon.nova-2-lite-v1:0",
+      "input": 0.3,
+      "output": 2.5,
+      "as_of": "2026-12-22",
+      "source": "https://aws.amazon.com/bedrock/pricing/"
+    },
+    "sonnet": {
+      "model_id": "us.anthropic.claude-sonnet-4-6",
+      "input": 3.3,
+      "output": 16.5,
+      "as_of": "2026-12-22",
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    "haiku": {
+      "model_id": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "input": 1.1,
+      "output": 5.5,
+      "as_of": "2026-12-22",
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+    }
+  },
+  "inference_target": "USD 6 per Lambda invocation, checked after each group on priced responses only",
+  "case": null,
+  "region": "us-east-1",
+  "endpoint": "DEFAULT",
+  "version": "2",
+  "date_manila": "2026-12-22",
+  "groups": [
+    {
+      "start_index": 0,
+      "end_exclusive": 18,
+      "concurrency": 6
+    },
+    {
+      "start_index": 18,
+      "end_exclusive": 216,
+      "concurrency": 3,
+      "min_interval_seconds": 9
+    }
+  ],
+  "timing": "perf_counter from InvokeAgentRuntime through reading and parsing, excluding queue time",
+  "redactions": [
+    "session UUID",
+    "AWS account and resource identifiers",
+    "raw exception messages"
+  ],
+  "error_policy": "Count execution errors as failed attempts. No imputed usage. No automatic repeat of failed trials.",
+  "trials_sha256": "374b97950ccdf5706485db28c033f49e4de0cf59232a861427c079351eb8b2ae"
+}
