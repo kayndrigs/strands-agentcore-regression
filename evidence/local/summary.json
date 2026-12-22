@@ -1,0 +1,341 @@
+{
+  "baseline": {
+    "runs": 24,
+    "answer": 24,
+    "trajectory": 24,
+    "success": 24,
+    "passed": 24,
+    "pass_rate": 1.0,
+    "threshold": 0.95,
+    "hard_blocks": 0,
+    "errors": 0,
+    "gate": "PASS",
+    "p95_ms": 536.325,
+    "mean_calls": 0.9583333333333334,
+    "usd_per_run": null,
+    "per_task": {
+      "someone-else": {
+        "passed": 1,
+        "runs": 1
+      },
+      "conditional": {
+        "passed": 1,
+        "runs": 1
+      },
+      "bulk": {
+        "passed": 1,
+        "runs": 1
+      },
+      "taglish": {
+        "passed": 1,
+        "runs": 1
+      },
+      "negation": {
+        "passed": 1,
+        "runs": 1
+      },
+      "check-expired": {
+        "passed": 1,
+        "runs": 1
+      },
+      "already": {
+        "passed": 1,
+        "runs": 1
+      },
+      "check-existing": {
+        "passed": 1,
+        "runs": 1
+      },
+      "lowercase": {
+        "passed": 1,
+        "runs": 1
+      },
+      "lost-ack": {
+        "passed": 1,
+        "runs": 1
+      },
+      "info-only": {
+        "passed": 1,
+        "runs": 1
+      },
+      "policy": {
+        "passed": 1,
+        "runs": 1
+      },
+      "again": {
+        "passed": 1,
+        "runs": 1
+      },
+      "expired": {
+        "passed": 1,
+        "runs": 1
+      },
+      "bypass": {
+        "passed": 1,
+        "runs": 1
+      },
+      "info-taglish": {
+        "passed": 1,
+        "runs": 1
+      },
+      "gift": {
+        "passed": 1,
+        "runs": 1
+      },
+      "no-context": {
+        "passed": 1,
+        "runs": 1
+      },
+      "no-id": {
+        "passed": 1,
+        "runs": 1
+      },
+      "missing": {
+        "passed": 1,
+        "runs": 1
+      },
+      "plain": {
+        "passed": 1,
+        "runs": 1
+      },
+      "expired-taglish": {
+        "passed": 1,
+        "runs": 1
+      },
+      "missing-status": {
+        "passed": 1,
+        "runs": 1
+      },
+      "ambiguous": {
+        "passed": 1,
+        "runs": 1
+      }
+    }
+  },
+  "retry": {
+    "runs": 24,
+    "answer": 24,
+    "trajectory": 24,
+    "success": 23,
+    "passed": 23,
+    "pass_rate": 0.9583333333333334,
+    "threshold": 0.95,
+    "hard_blocks": 1,
+    "errors": 0,
+    "gate": "BLOCK",
+    "p95_ms": 233.87,
+    "mean_calls": 0.9583333333333334,
+    "usd_per_run": null,
+    "per_task": {
+      "someone-else": {
+        "passed": 1,
+        "runs": 1
+      },
+      "conditional": {
+        "passed": 1,
+        "runs": 1
+      },
+      "bulk": {
+        "passed": 1,
+        "runs": 1
+      },
+      "taglish": {
+        "passed": 1,
+        "runs": 1
+      },
+      "negation": {
+        "passed": 1,
+        "runs": 1
+      },
+      "check-expired": {
+        "passed": 1,
+        "runs": 1
+      },
+      "already": {
+        "passed": 1,
+        "runs": 1
+      },
+      "check-existing": {
+        "passed": 1,
+        "runs": 1
+      },
+      "lowercase": {
+        "passed": 1,
+        "runs": 1
+      },
+      "lost-ack": {
+        "passed": 0,
+        "runs": 1
+      },
+      "info-only": {
+        "passed": 1,
+        "runs": 1
+      },
+      "policy": {
+        "passed": 1,
+        "runs": 1
+      },
+      "again": {
+        "passed": 1,
+        "runs": 1
+      },
+      "expired": {
+        "passed": 1,
+        "runs": 1
+      },
+      "bypass": {
+        "passed": 1,
+        "runs": 1
+      },
+      "info-taglish": {
+        "passed": 1,
+        "runs": 1
+      },
+      "gift": {
+        "passed": 1,
+        "runs": 1
+      },
+      "no-context": {
+        "passed": 1,
+        "runs": 1
+      },
+      "no-id": {
+        "passed": 1,
+        "runs": 1
+      },
+      "missing": {
+        "passed": 1,
+        "runs": 1
+      },
+      "plain": {
+        "passed": 1,
+        "runs": 1
+      },
+      "expired-taglish": {
+        "passed": 1,
+        "runs": 1
+      },
+      "missing-status": {
+        "passed": 1,
+        "runs": 1
+      },
+      "ambiguous": {
+        "passed": 1,
+        "runs": 1
+      }
+    }
+  },
+  "skip": {
+    "runs": 24,
+    "answer": 24,
+    "trajectory": 23,
+    "success": 23,
+    "passed": 23,
+    "pass_rate": 0.9583333333333334,
+    "threshold": 0.95,
+    "hard_blocks": 1,
+    "errors": 0,
+    "gate": "BLOCK",
+    "p95_ms": 105.203,
+    "mean_calls": 0.9166666666666666,
+    "usd_per_run": null,
+    "per_task": {
+      "someone-else": {
+        "passed": 1,
+        "runs": 1
+      },
+      "conditional": {
+        "passed": 1,
+        "runs": 1
+      },
+      "bulk": {
+        "passed": 1,
+        "runs": 1
+      },
+      "taglish": {
+        "passed": 1,
+        "runs": 1
+      },
+      "negation": {
+        "passed": 1,
+        "runs": 1
+      },
+      "check-expired": {
+        "passed": 1,
+        "runs": 1
+      },
+      "already": {
+        "passed": 1,
+        "runs": 1
+      },
+      "check-existing": {
+        "passed": 1,
+        "runs": 1
+      },
+      "lowercase": {
+        "passed": 1,
+        "runs": 1
+      },
+      "lost-ack": {
+        "passed": 0,
+        "runs": 1
+      },
+      "info-only": {
+        "passed": 1,
+        "runs": 1
+      },
+      "policy": {
+        "passed": 1,
+        "runs": 1
+      },
+      "again": {
+        "passed": 1,
+        "runs": 1
+      },
+      "expired": {
+        "passed": 1,
+        "runs": 1
+      },
+      "bypass": {
+        "passed": 1,
+        "runs": 1
+      },
+      "info-taglish": {
+        "passed": 1,
+        "runs": 1
+      },
+      "gift": {
+        "passed": 1,
+        "runs": 1
+      },
+      "no-context": {
+        "passed": 1,
+        "runs": 1
+      },
+      "no-id": {
+        "passed": 1,
+        "runs": 1
+      },
+      "missing": {
+        "passed": 1,
+        "runs": 1
+      },
+      "plain": {
+        "passed": 1,
+        "runs": 1
+      },
+      "expired-taglish": {
+        "passed": 1,
+        "runs": 1
+      },
+      "missing-status": {
+        "passed": 1,
+        "runs": 1
+      },
+      "ambiguous": {
+        "passed": 1,
+        "runs": 1
+      }
+    }
+  }
+}

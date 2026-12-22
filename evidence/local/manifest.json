@@ -1,0 +1,26 @@
+{
+  "started": "2026-12-21T16:23:03.926250+00:00",
+  "mode": "replay",
+  "variants": [
+    "baseline",
+    "retry",
+    "skip"
+  ],
+  "repeats": 1,
+  "threshold": 0.95,
+  "seed": 211,
+  "agent_sha256": "e141e0f9912d71a382617b4eeb36300fe65ca22f232ddfc1bca777a39a536688",
+  "suite_sha256": "99586575246ffc8bdafc52e512d555cef1ffedb5846ea42b1d7b297ea6dea60d",
+  "sdk": {
+    "strands-agents": "1.70.0",
+    "boto3": "1.45.5",
+    "bedrock-agentcore": "1.30.0"
+  },
+  "models": {},
+  "rates": {},
+  "inference_target": null,
+  "case": null,
+  "region": null,
+  "endpoint": null,
+  "version": null
+}
